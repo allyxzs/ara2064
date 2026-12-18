@@ -1,0 +1,8 @@
+{
+  "students": 640,
+  "teachers": 32,
+  "ai_hours": 2.5,
+  "budget_per_student": 420,
+  "device_access_pct": 86,
+  "training_hours": 24
+}
